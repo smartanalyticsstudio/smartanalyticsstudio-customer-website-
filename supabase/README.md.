@@ -1,0 +1,21 @@
+SmartAnalyticsStudio – Supabase
+
+This folder contains documentation about the project's Supabase database.
+
+Files
+
+- "DATABASE-INVENTORY.md" – Database tables, security notes and storage buckets.
+- "SCHEMA-AUDIT.md" – Database structure, primary keys, foreign keys and indexes.
+
+Database Backup
+
+A full PostgreSQL database backup was created using "pg_dump" in custom archive format.
+
+The encrypted backup is stored separately and is not included in this GitHub repository.
+
+Security
+
+- Never commit database passwords or API secrets.
+- Never upload the unencrypted database backup.
+- Keep encryption passwords private.
+- Supabase Storage files are separate from the database backup.

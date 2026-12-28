@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartanalyticsstudio.pages.dev/sitemap.xml

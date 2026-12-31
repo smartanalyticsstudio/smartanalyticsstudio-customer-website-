@@ -1,0 +1,49 @@
+/* SmartAnalyticsStudio About and FAQ section */
+#about.sas-about { color:#0a2340; font:15px/1.5 Arial,sans-serif; scroll-margin-top:12px }
+#about.sas-about details { margin:0; padding:0; border:0 }
+#about.sas-about > * { min-width:0; overflow-wrap:anywhere }
+#about.sas-about .sas-learning-benefits { background:transparent; grid-template-columns:1fr }
+#about.sas-about summary:hover { color:#006e70 }
+#about.sas-about .support-link:hover { background:#ffc46b }
+#about.sas-about a { color:inherit;text-underline-offset:3px }
+#about.sas-about h2, #about.sas-about h3, #about.sas-about b, #about.sas-about strong, #about.sas-about summary, #about.sas-about .support-link { font-family:dm,Arial,sans-serif;font-weight:700 }
+#about.sas-about { max-width:1160px;margin:auto;padding:28px 16px 32px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:18px 26px;grid-template-areas:"about faq" "support faq";align-content:start;align-items:start }
+#about.sas-about h2 { font-size:28px;line-height:1.15;letter-spacing:-.8px;margin:0 0 17px }
+#about.sas-about h2:after { content:"";display:block;width:46px;height:4px;border-radius:3px;background:#f7b538;margin:9px 0 0 }
+#about.sas-about .about-area { grid-area:about }
+#about.sas-about .about-card { background:radial-gradient(ellipse at 0 0,#104d62 0%,transparent 60%),linear-gradient(115deg,#0a2941,#091a2f);color:#f7fbff;border-radius:18px;border:1px solid #25475c;padding:27px 27px 24px;box-shadow:0 7px 20px #122b4812;overflow:hidden }
+#about.sas-about .sas-about-logo { display:block;width:48px;height:48px;object-fit:contain;border-radius:50%;margin-bottom:18px }
+#about.sas-about .about-card h3 { font-size:31px;line-height:1.12;letter-spacing:-1.1px;margin:0 0 12px }
+#about.sas-about .about-card h3 span { color:#ffd18a }
+#about.sas-about .about-card>p { margin:0 0 19px;font-size:15px;color:#c6d8e6;line-height:1.55 }
+#about.sas-about .sas-learning-benefits { list-style:none;margin:0;padding:15px 0 0;border-top:1px solid #c5e9f02b;display:grid;gap:12px }
+#about.sas-about .sas-learning-benefits li { display:flex;align-items:center;gap:11px;line-height:1.35;font-size:15px }
+#about.sas-about .tick { width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none;background:#123f50;color:#68eee0;font-size:16px;font-weight:700 }
+#about.sas-about .faq-area { grid-area:faq }
+#about.sas-about .faq-list { border:1px solid #d6e2ed;border-radius:17px;overflow:hidden;background:#fff;box-shadow:0 7px 20px #122b480c }
+#about.sas-about details+details { border-top:1px solid #dce5ee }
+#about.sas-about summary { list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 17px;font-size:16px;line-height:1.35;min-height:54px;color:#0a2340 }
+#about.sas-about summary::-webkit-details-marker { display:none }
+#about.sas-about summary:after { content:"+";border-radius:50%;background:#e9f7f5;color:#007d79;width:27px;height:27px;flex:none;display:grid;place-items:center;font:700 20px/1 Arial,sans-serif }
+#about.sas-about details[open] summary { color:#006e70 }
+#about.sas-about details[open] summary:after { content:"−";background:#007d79;color:white }
+#about.sas-about details[open] { background:#f8fcfd }
+#about.sas-about details p { margin:0;padding:0 54px 17px 17px;color:#405a70;font-size:14px;line-height:1.6 }
+#about.sas-about summary:focus-visible, #about.sas-about .support-link:focus-visible { outline:3px solid #008f8f;outline-offset:-4px }
+#about.sas-about .support { grid-area:support;display:flex;align-items:flex-start;gap:14px;border:1px solid #d6e2ed;padding:20px;border-radius:15px;background:white;box-shadow:0 6px 18px #122b4809 }
+#about.sas-about .support-icon { width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:12px;background:#e2f7f4;color:#007b77;font:700 23px/1 dm,Arial }
+#about.sas-about .support h3 { font-size:20px;line-height:1.2;letter-spacing:-.4px;margin:0 0 6px }
+#about.sas-about .support p { color:#435a70;margin:0 0 14px;font-size:14px }
+#about.sas-about .support-link { display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:43px;padding:10px 18px;border-radius:10px;background:#ffd18a;color:#0a2340;text-decoration:none;font-size:14px }
+
+@media (max-width: 760px) {
+#about.sas-about { grid-template-columns:1fr;grid-template-areas:"about" "faq" "support";padding:22px 16px 26px;gap:25px }
+#about.sas-about h2 { font-size:26px }
+#about.sas-about .about-card { padding:23px 22px }
+#about.sas-about .about-card h3 { font-size:29px }
+#about.sas-about .about-card>p { font-size:14px }
+#about.sas-about .sas-learning-benefits li { font-size:14px }
+#about.sas-about .support { padding:18px }
+#about.sas-about summary { padding:14px;font-size:15px }
+#about.sas-about details p { padding:0 17px 16px 14px }
+}

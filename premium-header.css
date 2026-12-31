@@ -1,0 +1,144 @@
+/* SmartAnalyticsStudio — responsive storefront header only. */
+html { scroll-padding-top: 96px; }
+.sas-header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  color: #f7faff;
+  background: linear-gradient(110deg, #0c2238, #0b192d 60%);
+  border-bottom: 1px solid #d9ad6e;
+  box-shadow: 0 5px 20px #06142626;
+}
+.sas-header .sas-header-nav {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px clamp(16px, 3vw, 36px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: clamp(8px, 1.7vw, 26px);
+}
+.sas-header .brand {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 12px;
+  font: 700 clamp(17px, 1.65vw, 23px)/1.15 dm, system-ui, sans-serif;
+  color: #f7faff;
+  letter-spacing: -.035em;
+}
+.sas-header .brand img {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.sas-header .brand span { overflow-wrap: normal; }
+.sas-header .brand small {
+  display: block;
+  margin-top: 5px;
+  font: 500 11px/1.2 system-ui, sans-serif;
+  letter-spacing: .025em;
+  color: #ffd08a;
+}
+.sas-header .sas-header-home,
+.sas-header .nav-shop,
+.sas-header #statusBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  flex: 0 0 auto;
+  border: 0;
+  background: transparent;
+  color: #e9eff8;
+  font: 650 14px/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 7px;
+  transition: color .16s ease, background-color .16s ease;
+}
+.sas-header .sas-header-home:hover,
+.sas-header .nav-shop:hover,
+.sas-header #statusBtn:hover {
+  color: #ffd08a;
+  background: #ffffff0c;
+  filter: none;
+}
+.sas-header .sas-header-instagram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  color: #ffd08a;
+  border: 1px solid #ffd08a40;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color .16s ease;
+}
+.sas-header .sas-header-instagram::before {
+  width: 21px;
+  height: 21px;
+  margin: 0;
+  flex: none;
+}
+.sas-header .sas-header-instagram:hover { background: #ffd08a18; }
+/* The existing marketing script may append its own Instagram text link.
+   The nav already has one; keep the marketing visibility toggle unchanged. */
+.sas-header > a[href*="instagram.com/smartanalyticsstudio"] { display: none; }
+.sas-header #cartBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 13px;
+  color: #10233b;
+  background: #ffd08a;
+  border: 1px solid #ffd08a;
+  border-radius: 10px;
+  font: 750 14px/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+  transition: background-color .16s ease;
+}
+.sas-header #cartBtn:hover { background: #ffe0ab; filter: none; }
+.sas-header #count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: #10233b;
+  color: #ffd08a;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.sas-header a:focus-visible, .sas-header button:focus-visible {
+  outline: 2px solid #ffd08a;
+  outline-offset: 3px;
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  .sas-header .sas-header-nav { gap: 8px; padding-inline: 14px; }
+  .sas-header .brand { font-size: 17px; gap: 7px; }
+  .sas-header .brand img { width: 40px; height: 40px; }
+  .sas-header .sas-header-home, .sas-header .nav-shop, .sas-header #statusBtn { padding-inline: 5px; font-size: 13px; }
+}
+/* The original 700px breakpoint is also where the bottom dock appears. */
+@media (max-width: 700px) {
+  html { scroll-padding-top: 82px; }
+  .sas-header .sas-header-nav { padding: 9px 14px; gap: 10px; }
+  .sas-header .brand { gap: 9px; font-size: clamp(15px, 4.2vw, 20px); }
+  .sas-header .brand img { width: 42px; height: 42px; }
+  .sas-header .brand small { font-size: 10px; margin-top: 4px; }
+  .sas-header .sas-header-home, .sas-header .nav-shop,
+  .sas-header #statusBtn, .sas-header #cartBtn { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sas-header a, .sas-header button { transition: none; }
+}
